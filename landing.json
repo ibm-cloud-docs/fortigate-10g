@@ -11,6 +11,10 @@
         "href": "/docs/fortigate-10g?topic=fortigate-10g-deprecation-fortigate"
       },
       {
+        "title": "Migrate from FortiGate Security Appliance 10G to vFSA",
+        "href": "/docs/fortigate-10g?topic=fortigate-10g-fsa-to-vfsa-migration"
+      },
+      {
         "title": "Viewing all firewalls",
         "href": "/docs/fortigate-10g?topic=fortigate-10g-viewing-a-list-of-firewalls"
       },
