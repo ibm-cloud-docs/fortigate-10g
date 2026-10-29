@@ -24,10 +24,7 @@ toc:
   - navgroup:
       id: tutorial
       topics:
-      - topicgroup:
-          label: Tutorials
-          topics:
-          - include: ../vfsa/fsa-to-vfsa-migration.md
+      - include: ../vfsa/fsa-to-vfsa-migration.md
   - navgroup:
       id: howto
       topics:
