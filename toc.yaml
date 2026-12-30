@@ -13,6 +13,10 @@ toc:
   - navgroup:
       id: learn
       topics:
+      - topic: deprecation.md
+        navtitle: Deprecation
+      - topic: getting-started.md
+        navtitle: Getting started
       - topic: about.md
         navtitle: About
       - topic: explore-firewalls.md
