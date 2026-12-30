@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2024
-lastupdated: "2024-10-24"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: view, viewing, firewalls, list
 
@@ -12,12 +12,12 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Viewing all firewalls
+# Viewing FortiGate firewalls in IBM Cloud
 {: #viewing-a-list-of-firewalls}
 {: help}
 {: support}
 
-You can see a list of the current FortiGate Security Appliance 10 Gbps firewalls that are associated with your account by using the instructions here.
+Learn how to view and list FortiGate Security Appliance 10 Gbps firewalls associated with your {{site.data.keyword.cloud}} account by using the console.
 {: shortdesc}
 
 1. From your browser, open the [IBM Cloud console](https://cloud.ibm.com){: external} and log in to your account.

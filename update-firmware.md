@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-30"
 
 keywords: updating, firmware, fortigate
 
@@ -12,11 +12,13 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating the FSA 10 Gbps firmware
+# Updating FortiGate Security Appliance 10 Gbps firmware in IBM Cloud
 {: #updating-fsa-10g}
 
-You can update a FortiGate Security Appliance (FSA) FG-1500DT 10 Gbps to the latest available firmware version by opening a [support case](/docs/fortigate-10g?topic=fortigate-10g-getting-help-and-support-for-fortigate-security-appliance-10gbps) in the IBM Cloud portal with the following information:
+Learn how to update your FortiGate Security Appliance 10 Gbps firmware to the latest version by opening a support case in the {{site.data.keyword.cloud}} portal.
 {: shortdesc}
+
+To update a FortiGate Security Appliance (FSA) FG-1500DT 10 Gbps to the latest available firmware version, open a [support case](/docs/fortigate-10g?topic=fortigate-10g-getting-help-and-support-for-fortigate-security-appliance-10gbps) in the IBM Cloud portal with the following information:
 
 * The firmware version to which you want to update, which is predetermined now.
 * The name or IP address of your FortiGate appliance.

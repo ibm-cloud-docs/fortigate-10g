@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-08-22"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: available, data, centers
 
@@ -12,10 +12,10 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Available data centers
+# IBM Cloud data centers: Locations and availability
 {: #available-data-centers}
 
-Each {{site.data.keyword.cloud}} data center is connected to the IBM global private network — making data transfers faster and more efficient everywhere. The available FSA data centers and their locations are listed here.
+Discover the available {{site.data.keyword.cloud}} data centers and their locations, connected through the IBM global private network for faster data transfers.
 {: shortdesc}
 
 | Data Center | Location |

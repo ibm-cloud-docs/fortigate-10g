@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2021
-lastupdated: "2021-11-22"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 subcollection: fortigate-10g
 
@@ -10,11 +10,13 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing permissions
+# Managing FortiGate Security Appliance permissions in IBM Cloud
 {: #managing-permissions}
 
-To view and manage your FortiGate Security Appliance (FSA) 10 Gbps firewalls you need the correct permissions. After your account administrator grants your user account permissions and access, you can view your FSA 10 Gbps firewall details by using the {{site.data.keyword.cloud}} console, or by using the {{site.data.keyword.slapi_short}}. The information or actions that you see depend on your permissions.
+Learn how to manage permissions for FortiGate Security Appliance 10 Gbps firewalls in {{site.data.keyword.cloud}}, including required permissions and access.
 {: shortdesc}
+
+To view and manage your FortiGate Security Appliance (FSA) 10 Gbps firewalls you need the correct permissions. After your account administrator grants your user account permissions and access, you can view your FSA 10 Gbps firewall details by using the {{site.data.keyword.cloud}} console, or by using the {{site.data.keyword.slapi_short}}. The information or actions that you see depend on your permissions.
 
 The following permissions are required for viewing and managing various parts of your FSA 10 Gbps firewalls:
 
