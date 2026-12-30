@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2019
-lastupdated: "2019-11-10"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: cancel, firewall
 
@@ -12,13 +12,15 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Canceling your FortiGate Security Appliance 10 Gbps
+# Canceling FortiGate Security Appliance 10 Gbps on IBM Cloud
 {: #canceling-your-fortigate-security-appliance-10gbps}
 {: help}
 {: support}
 
-A FortiGate Security Appliance 10 Gbps can be cancelled immediately or on the anniversary date. Cancelling on the anniversary date keeps the firewall active until the beginning of the next billing period.
+Learn how to cancel your FortiGate Security Appliance 10 Gbps immediately or on the anniversary date, keeping it active until the next billing cycle.
 {: shortdesc}
+
+A FortiGate Security Appliance 10 Gbps can be cancelled immediately or on the anniversary date. Canceling on the anniversary date keeps the firewall active until the beginning of the next billing period.
 
 Take the following steps to cancel a firewall:
 

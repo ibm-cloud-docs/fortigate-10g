@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017
-lastupdated: "2019-11-10"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: fortiguard, add-ons
 
@@ -12,10 +12,10 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FortiGuard firewall add-ons
+# FortiGuard add-ons for FortiGate Security Appliance
 {: #fortiguard-firewall-addons}
 
-The following FortiGuard add-ons are available for the FortiGate Security Appliance 10 Gbps.
+Discover the available FortiGuard add-ons for the FortiGate Security Appliance 10 Gbps, including antivirus, IPS, and web filtering services.
 {: shortdesc}
 
 * [Fortiguard Antivirus Security Service](https://www.fortinet.com/support/support-services/fortiguard-security-subscriptions/antivirus){: external}

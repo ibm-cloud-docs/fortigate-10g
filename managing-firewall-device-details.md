@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2019
-lastupdated: "2019-11-10"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: manage, managing, firewall, details, devices
 
@@ -12,11 +12,13 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing firewall device details
+# Managing FortiGate firewall device details in IBM Cloud
 {: #managing-firewall-device-details}
 
-You can see the device details for a FortiGate Security Appliance 10 Gbps by clicking the link for the device under the Firewall Name column. This link directs you to the Device Overview page.
+Learn how to manage your FortiGate Security Appliance 10 Gbps device details, restore default settings, and access the FSA portal in {{site.data.keyword.cloud}}.
 {: shortdesc}
+
+You can see the device details for a FortiGate Security Appliance 10 Gbps by clicking the link for the device under the Firewall Name column. This link directs you to the Device Overview page.
 
 ## Restoring default firewall settings
 {: #restore-default-firewall-settings}

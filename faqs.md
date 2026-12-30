@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-07-14"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: faqs, firewall, gateway
 
@@ -12,10 +12,10 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for FortiGate Security Appliance 10 Gbps
+# FortiGate Security Appliance 10 Gbps: FAQs and configuration
 {: #faqs-for-fortigate-security-appliance-10gbps}
 
-The following are some frequently asked questions you may have about working with the FortiGate Security Appliance 10 Gbps firewall.
+Get answers to frequently asked questions about FortiGate Security Appliance 10 Gbps, including differences with other appliances and configuration.
 {: shortdesc}
 
 ## What is the difference between FortiGate Security Appliance (FSA) 10 Gbps and FSA 1 Gbps? What about Virtual Router Appliance?

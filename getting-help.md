@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-30"
 
 keywords: help, support, troubleshoot, contact
 
@@ -12,10 +12,10 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support for FortiGate Security Appliance 10 Gbps
+# Getting help and support for FortiGate Security Appliance in IBM Cloud
 {: #getting-help-and-support-for-fortigate-security-appliance-10gbps}
 
-If you experience an issue or have questions when using FortiGate Security Appliance 10 Gbps, you can use the following resources before you open a support case.
+Resolve issues with FortiGate Security Appliance 10 Gbps on {{site.data.keyword.cloud}} by using troubleshooting resources, FAQs, and support cases.
 {: shortdesc}
 
 * Troubleshoot with {{site.data.keyword.paver_full}}{: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.

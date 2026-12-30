@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-03-05"
+lastupdated: "2026-12-30"
 
 keywords: updates, additions, improvements
 
@@ -14,10 +14,11 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Release notes for FortiGate Security Appliance 10 Gbps
+# FortiGate Security Appliance 10 Gbps release notes and updates
 {: #fortigate-10g-release-notes}
 
-Find out about new and updated features in FSA 10 Gbps.
+Discover the latest features, bug fixes, firmware updates, and security notices for FortiGate Security Appliance 10 Gbps on {{site.data.keyword.cloud}}.
+{: shortdesc}
 
 ## 5 March 2026
 {: #fortigate-10g-mar2026}

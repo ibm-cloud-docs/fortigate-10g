@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2019
-lastupdated: "2019-11-13"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: manage, vlans, managing, disassociate, route, vlan, firewall
 
@@ -12,10 +12,10 @@ subcollection: fortigate-10g
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing VLANs
+# Managing VLANs with FortiGate Security Appliance on IBM Cloud
 {: #managing-vlans}
 
-You can manage the VLAN associated with your FortiGate Security Appliance (FSA) 10 Gbps with the instructions here.
+Learn how to manage VLANs associated with your FortiGate Security Appliance on {{site.data.keyword.cloud}}, including associating, disassociating, and routing.
 {: shortdesc}
 
 First, go to the Device Overview page. Then, click **VLANs** in the side navigation, **Manage** in the Status Module, or the **Manage All** link in the VLAN module.

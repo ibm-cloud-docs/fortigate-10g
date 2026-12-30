@@ -13,14 +13,20 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - deprecation.md
-      - about.md
-      - explore-firewalls.md
+      - topic: deprecation.md
+        navtitle: Deprecation
+      - topic: getting-started.md
+        navtitle: Getting started
+      - topic: about.md
+        navtitle: About
+      - topic: explore-firewalls.md
+        navtitle: Exploring firewalls
       - include: ../gateway-appliance/ga-raci.md
       - link:
           label: What is network security?
           href: https://www.ibm.com/think/topics/network-security
-      - release-notes.md
+      - topic: release-notes.md
+        navtitle: Release notes
   - navgroup:
       id: tutorial
       topics:
@@ -28,23 +34,33 @@ toc:
   - navgroup:
       id: howto
       topics:
-      - viewing-firewalls.md
-      - managing-firewall-device-details.md
-      - managing-vlans.md
-      - cancelling-firewall.md
-      - managing-permissions.md
-      - update-firmware.md
+      - topic: viewing-firewalls.md
+        navtitle: Viewing firewalls
+      - topic: managing-firewall-device-details.md
+        navtitle: Managing device details
+      - topic: managing-vlans.md
+        navtitle: Managing VLANs
+      - topic: cancelling-firewall.md
+        navtitle: Canceling a firewall
+      - topic: managing-permissions.md
+        navtitle: Managing permissions
+      - topic: update-firmware.md
+        navtitle: Updating firmware
   - navgroup:
       id: reference
       topics:
-      - connect-details.md
+      - topic: connect-details.md
+        navtitle: Available data centers
       - include: ../infrastructure-hub/ips.md
-      - fortiguard-addons.md
+      - topic: fortiguard-addons.md
+        navtitle: FortiGuard add-ons
       - link:
           label: Fortinet website
           href: https://www.fortinet.com/
   - navgroup:
       id: help
       topics:
-      - faqs.md
-      - getting-help.md
+      - topic: faqs.md
+        navtitle: FAQs
+      - topic: getting-help.md
+        navtitle: Getting help
